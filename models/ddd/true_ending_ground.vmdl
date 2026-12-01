@@ -1,0 +1,124 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc41:version{12fc9d44-453a-4ae4-b4d9-7e2ac0bbd4e0} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "BoneMarkupList"
+				bone_cull_type = "None"
+				primary_root_bone = ""
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderMeshFile"
+						filename = "models/ddd/fbx/mesh/true_ending_ground.fbx"
+						import_scale = 1.0
+						import_filter = 
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "MaterialGroupList"
+				children = 
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps = 
+						[
+							{
+								from = "trash_can.vmat"
+								to = "materials/models/props/cs_office/trash_can.vmat"
+							},
+							{
+								from = "street_trashcan_03_clean.vmat"
+								to = "models/generic/street_trashcan_03/street_trashcan_03_clean.vmat"
+							},
+							{
+								from = "office_stationary_01_clean.vmat"
+								to = "models/generic/office_stationary_01/office_stationary_01_clean.vmat"
+							},
+							{
+								from = "mkt_table2.vmat"
+								to = "materials/models/cs_italy/mkt_table2.vmat"
+							},
+							{
+								from = "lamps_off.vmat"
+								to = "materials/models/props_interiors/lamps_off.vmat"
+							},
+							{
+								from = "food_container_set_1.vmat"
+								to = "models/de_overpass/decorations/food/food_container_set_1.vmat"
+							},
+							{
+								from = "clipboard01.vmat"
+								to = "materials/models/props_interiors/clipboard01.vmat"
+							},
+							{
+								from = "chair_folding_01.vmat"
+								to = "models/generic/chair_folding_01/chair_folding_01.vmat"
+							},
+							{
+								from = "baggage_concrete_wall_01.vmat"
+								to = "materials/ar_baggage/baggage_concrete_wall_01.vmat"
+							},
+							{
+								from = "arms_dealer_props_01a.vmat"
+								to = "models/generic/armsdealer_desk_01a/arms_dealer_props_01a.vmat"
+							},
+							{
+								from = ""
+								to = "materials/ar_baggage/baggage_concrete_floor_01.vmat"
+							},
+						]
+						use_global_default = false
+						global_default_material = ""
+					},
+				]
+			},
+			{
+				_class = "AnimationList"
+				children = 
+				[
+					{
+						_class = "AnimFile"
+						name = "animated_model_test"
+						is_default_idle_anim = false
+						activity_name = ""
+						activity_weight = 1
+						weight_list_name = ""
+						fade_in_time = 0.2
+						fade_out_time = 0.2
+						looping = false
+						delta = false
+						worldSpace = false
+						hidden = false
+						anim_markup_ordered = false
+						disable_compression = false
+						animgraph_additive = false
+						delete_from_compiled_model = false
+						source_filename = "models/ddd/fbx/mesh/true_ending_ground.fbx"
+						import_bone_scales = false
+						start_frame = -1
+						end_frame = -1
+						framerate = -1.0
+						reverse = false
+						additional_anim_files = [  ]
+					},
+				]
+				default_root_bone_name = ""
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		document_sub_type = "ModelDocSubType_None"
+	}
+}
