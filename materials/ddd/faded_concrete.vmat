@@ -1,0 +1,101 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "csgo_complex.vfx"
+
+	//---- Translucent ----
+	F_TRANSLUCENT 1
+
+	//---- Ambient Occlusion ----
+	TextureAmbientOcclusion "materials/ddd/materials/ar_baggage/baggage_concretewall_01_color_psd_e69f0900_ambientocclusion1.png"
+
+	//---- Color ----
+	g_flModelTintAmount "1.000"
+	g_flTexCoordRotation "0.000"
+	g_nScaleTexCoordUByModelScaleAxis "0" // None
+	g_nScaleTexCoordVByModelScaleAxis "0" // None
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	g_vTexCoordCenter "[0.500 0.500]"
+	g_vTexCoordOffset "[0.000 0.000]"
+	g_vTexCoordScale "[1.000 1.000]"
+	g_vTexCoordScrollSpeed "[0.000 0.000]"
+	TextureColor "materials/ddd/materials/ar_baggage/baggage_concretewall_01_color_psd_e69f0900_color1.png"
+
+	//---- Fog ----
+	g_bFogEnabled "1"
+
+	//---- Lighting ----
+	g_flMetalness "0.000"
+	TextureRoughness "materials/ddd/materials/ar_baggage/baggage_concretewall_01_normal_psd_c9a85a01_roughness1.png"
+
+	//---- Normal Map ----
+	TextureNormal "materials/ddd/materials/ar_baggage/baggage_concretewall_01_normal_psd_c9a85a01_normal1.png"
+
+	//---- Texture Address Mode ----
+	g_nTextureAddressModeU "0" // Wrap
+	g_nTextureAddressModeV "0" // Wrap
+
+	//---- Translucent ----
+	g_flOpacityScale "1.000"
+	TextureTranslucency "materials/ddd/fade_mask.png"
+
+	UnusedVariables
+	{
+		"g_bBorderTintMask2" "0"
+		"g_flBevelCurve2" "0"
+		"g_flBevelSoftness2" "0.1"
+		"g_flBevelSpread2" "0.1"
+		"g_flBevelStrength2" "0"
+		"g_flBorderOffset2" "0"
+		"g_flBorderSoftness2" "0.1"
+		"g_flBorderSpread2" "0.1"
+		"g_vBevelLayerAmount2" "[1.000 1.000]"
+		"g_vBorderLayerAmount2" "[1.000 0.000]"
+		"g_vBorderTint2" "[1.000000 1.000000 1.000000 0.000000]"
+		"g_flHorizontalSurfaceTolerance" "32"
+		"g_flWetnessUnderlyingHeightMapInfluence" "1"
+		"g_fPuddleBlendSoftness" "0.0801"
+		"g_fPuddleHeight" "0.5"
+		"g_fPuddleRoughness" "0.02"
+		"g_fPuddleSedimentOpacity" "0.25"
+		"g_fRainStrength" "1"
+		"g_fRippleStrength" "1"
+		"g_fWetEdgeSoftness" "0.2001"
+		"g_fWetEdgeSpread" "0.2"
+		"g_fWetEdgeStrength" "0.5"
+		"g_fWetnessStrength" "1"
+		"g_vPuddleSedimentColor" "[0.619608 0.560784 0.501961 0.000000]"
+		"g_flAlphaTestReference" "0.01"
+		"g_flAntiAliasedEdgeStrength" "0"
+		"g_flOcclusionCullingBoundsScale" "1"
+	}
+
+
+	VariableState
+	{
+		"Ambient Occlusion"
+		{
+		}
+		"Color"
+		{
+		}
+		"Fog"
+		{
+		}
+		"Lighting"
+		{
+			"Roughness" 0
+			"Metalness" 0
+		}
+		"Normal Map"
+		{
+		}
+		"Texture Address Mode"
+		{
+		}
+		"Translucent"
+		{
+		}
+	}
+}
